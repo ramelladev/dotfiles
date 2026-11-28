@@ -14,3 +14,5 @@ brew "k9s"
 brew "tmux"
 # Mise package manager
 brew "mise"
+# Kubectl
+brew "kubectl"

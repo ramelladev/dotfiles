@@ -11,4 +11,4 @@ ln -sfn "$SCRIPT_DIR/shells/bash"    ~/.config/bash
 ln -sf  "$SCRIPT_DIR/shells/bashrc"  ~/.bashrc
 ln -sf  "$SCRIPT_DIR/shells/bashrc"  ~/.bash_profile
 ln -sf  "$SCRIPT_DIR/tmux/tmux.conf" ~/.config/tmux/tmux.conf
-curl -sS https://starship.rs/install.sh | sh
+curl -sS https://starship.rs/install.sh | sh -s -- -y

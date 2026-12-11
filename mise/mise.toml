@@ -1,0 +1,4 @@
+[tools]
+starship = "latest"
+tmux = "latest"
+vim = "latest"

@@ -2,6 +2,6 @@
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu26.04",
   "features": {
     "ghcr.io/devcontainers-extra/features/mise:1": {}
-  }
+  },
   "postCreateCommand": "mise install"
 }

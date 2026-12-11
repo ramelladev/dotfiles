@@ -11,3 +11,7 @@ ln -sf  "$SCRIPT_DIR/shells/bashrc"  ~/.bashrc
 ln -sf  "$SCRIPT_DIR/shells/bashrc"  ~/.bash_profile
 ln -sf  "$SCRIPT_DIR/tmux/tmux.conf" ~/.config/tmux/tmux.conf
 ln -sf  "$SCRIPT_DIR/mise/mise.toml" ~/.config/mise/mise.toml
+
+if command -v mise > /dev/null then;
+  mise install
+fi

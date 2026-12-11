@@ -1,4 +1,5 @@
 [tools]
+direnv = "latest"
 starship = "latest"
 tmux = "latest"
 vim = "latest"
